@@ -1,0 +1,13 @@
+# --- C# / .NET ---
+bin/
+obj/
+.vs/
+*.user
+*.suo
+appsettings.Development.json
+
+# --- React / Node ---
+node_modules/
+dist/
+.env.local
+.DS_Store
